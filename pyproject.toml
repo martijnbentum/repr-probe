@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repr-probe"
+version = "0.1.0"
+description = "Train classifiers on model embeddings for probing analyses"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["repr_probe*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
